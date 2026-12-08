@@ -80,3 +80,8 @@ Concept and phases in [docs/deck-columns.md](docs/deck-columns.md).
 - [x] New icon "halo" (v0.2.1)
 - [x] Leaner writing assistant: little reasoning effort, smaller images (v0.2.2)
 - [x] GitHub releases v0.1.0, v0.2.0, v0.2.1 and v0.2.2 (0.2.x with Flatpak bundle)
+
+## GitHub presentation
+
+- [ ] Social preview image with the next update: a screenshot or a designed card of the app, 1280×640 PNG (2:1), under 1 MB, keep text and key content in the centre with ~40 px margin. Keep the source in the repo (`docs/social-preview.png`). Upload by hand under *Settings* | *General* | *Social preview* (there is no API for it). GitHub shows it on topic pages (github.com/topics/…), in Explore, and as the link card on Mastodon, Bluesky and in chats.
+- [ ] Add topics in the *About* box (e.g. `linux`, `gnome`, `gtk4`, `libadwaita`, `rust` – whatever fits); without topics the repository does not appear on any topic page.
